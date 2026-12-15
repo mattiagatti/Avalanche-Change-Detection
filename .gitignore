@@ -1,0 +1,13 @@
+__pycache__
+*.pyc
+*.pyo
+.ipynb_checkpoints
+.venv
+cache
+exp*
+logs
+output
+
+results
+external
+figures/out
